@@ -10,7 +10,7 @@ Official repository hosting the latest PDF versions of my Curriculum Vitae (CV) 
 ## Focus Areas
 
 * **Digital & Retail Banking:** Platform delivery, growth strategy, and digital product execution.
-* **AI & Finance:** Practical AI adoption, Sovereign AI perspectives, and industry thought leadership.
+* **AI & Finance:** Practical AI adoption and industry thought leadership.
 * **Speaking & Advisory:** Keynote sessions, mentoring, and community leadership.
 
 ## Contact
